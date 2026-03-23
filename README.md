@@ -1,15 +1,15 @@
 # Hi there, I'm Tareq 👋
 
 🎓 I'm a Software Engineering student, passionate about learning and building projects step by step.  
-💻 I enjoy working with **Java** (games, OOP, algorithms) and **JavaScript, HTML, CSS** (web apps).  
-📚 Currently exploring topics like **Dynamic Programming, Concurrency, and Networking**.  
-🎮 I’ve built projects like a 2D Java game and a Google Classroom-like platform (In Progress).  
+💻 I enjoy working with **Java** (games, OOP, algorithms) and **JavaScript, HTML, CSS, React , Node(express), MongoDB** (web apps).  
+📚 Currently exploring topics like **System Design , System Testing, Machine Learning**.  
+🎮 I’ve built projects like a Snake Game with SDL(1/2 project) ,2D Java game (2/1 project) , Web applications, App application with kotlin and also working on Google Classroom-like platform (In Progress).  
 
 ## 🔧 Skills & Interests
-- Programming: Java, JavaScript, HTML, CSS, C++, Python, MySql
-- Core Areas: Algorithms,Data Structure,OOP,Operating Systems, Software Requirements Engineering ,Data Base Management
-- Topics I’m learning: DP, Knapsack, Job Scheduling, Networking, CSS design, Node and Express  
-- Interests: Game development, Web applications, Problem-solving  
+- Programming: Java, JavaScript, HTML, CSS,C,C++, Python, MySql,React,Node.js(Express,js),MongoDB
+- Core Areas: Algorithms,Data Structure,OOP,Operating Systems,System Design, Software Requirements Engineering ,Data Base Management
+- Topics I’m learning: Data Structure,Unit Testing and UI testing, Machine Learning, Web Applications.
+- Interests: Game development, Web applications, Problem-solving , Machine Learning 
 
 ## 📌 Goals
 - Contribute to open-source projects  
